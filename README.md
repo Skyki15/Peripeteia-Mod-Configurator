@@ -2,6 +2,8 @@
 
 BepInEx mod for Peripeteia: an in-game settings menu for all your BepInEx mods. Click **Mod Configurator** under Options on the main menu or in the Esc menu to see and change every mod's settings on the spot, without closing the game or editing config files.
 
+**Download:** [PMC - Peripeteia Mod Configurator on ModDB](https://www.moddb.com/games/peripeteia/addons/pmc-peripeteia-mod-configurator)
+
 - Finds every installed BepInEx mod by itself, not only mine: anything that keeps its settings in BepInEx's config system shows up.
 - A list of mods on the left, their settings on the right, grouped by section, with a search box for mods and settings.
 - The right control for each setting: on/off switches, sliders with a value box, -/+ boxes, arrows for choices, a key catcher for key bindings and text fields.
